@@ -2,3 +2,5 @@ este universo é dividido entre luz e trevas, com regiões quase sempre iluminad
 outras regiões vivem na escuridão eterna, podendo ser gerado áreas conhecidas como crepusculos,
 os crepusculos são o local entre as áreas claras e escuras, criando um local de iluminação media
 
+Adaptadas: As especies de uma Área são adaptadas a viver naquele local, sendo incapazes de
+viver no outro, sendo o Crepusculo, a unica área que pode ser abtada por ambos os lados
